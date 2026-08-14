@@ -16,6 +16,7 @@
 /pcie_phy_0_ex/pcie_phy_0_ex.ip_user_files/
 /pcie_phy_0_ex/pcie_phy_0_ex.runs/
 /pcie_phy_0_ex/pcie_phy_0_ex.sim/
+/pcie_phy_0_ex/vcs_results/
 
 # Vivado temporary logs, journals, reports, checkpoints, and waveforms.
 /pcie_phy_0_ex/*.jou
