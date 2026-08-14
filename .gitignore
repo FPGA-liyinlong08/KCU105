@@ -1,0 +1,35 @@
+# Ignore everything at the repository root by default.
+/*
+
+# Keep this ignore file so the repository policy is versioned.
+!/.gitignore
+
+# The only project directory allowed in Git.
+!/pcie_phy_0_ex/
+!/pcie_phy_0_ex/**
+
+# Vivado temporary, cache, generated, and run-result directories.
+/pcie_phy_0_ex/.Xil/
+/pcie_phy_0_ex/pcie_phy_0_ex.cache/
+/pcie_phy_0_ex/pcie_phy_0_ex.gen/
+/pcie_phy_0_ex/pcie_phy_0_ex.hw/
+/pcie_phy_0_ex/pcie_phy_0_ex.ip_user_files/
+/pcie_phy_0_ex/pcie_phy_0_ex.runs/
+/pcie_phy_0_ex/pcie_phy_0_ex.sim/
+
+# Vivado temporary logs, journals, reports, checkpoints, and waveforms.
+/pcie_phy_0_ex/*.jou
+/pcie_phy_0_ex/*.log
+/pcie_phy_0_ex/*.str
+/pcie_phy_0_ex/*.backup.*
+/pcie_phy_0_ex/**/*.jou
+/pcie_phy_0_ex/**/*.log
+/pcie_phy_0_ex/**/*.str
+/pcie_phy_0_ex/**/*.backup.*
+/pcie_phy_0_ex/**/*.pb
+/pcie_phy_0_ex/**/*.rpt
+/pcie_phy_0_ex/**/*.dcp
+/pcie_phy_0_ex/**/*.wdb
+/pcie_phy_0_ex/**/*.wcfg
+/pcie_phy_0_ex/**/*.wpc
+/pcie_phy_0_ex/**/*.wdf
